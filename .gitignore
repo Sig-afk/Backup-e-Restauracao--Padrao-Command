@@ -1,0 +1,17 @@
+# Bytecode e pacotes Java compilados
+*.class
+*.jar
+
+# Diretórios de saída de build
+bin/
+out/
+
+# Arquivo de backup gerado em execução
+backup/
+*.ser
+
+# IDEs e sistema operacional
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
